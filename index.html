@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm tra Lịch sử 10 - Bài 11</title>
+    <style>
+        body { font-family: "Times New Roman", Times, serif; line-height: 1.6; background-color: #f0f2f5; padding: 20px; color: #1a1a1a; }
+        .container { max-width: 950px; margin: auto; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #bf0000; text-transform: uppercase; border-bottom: 2px solid #bf0000; padding-bottom: 10px; }
+        h2 { color: #0056b3; background: #eef6ff; padding: 10px; border-left: 5px solid #0056b3; margin-top: 30px; }
+        
+        .question-box { margin-bottom: 25px; padding: 20px; border: 1px solid #dee2e6; border-radius: 10px; transition: all 0.3s; }
+        .reading-box { background: #fffdf0; border: 1px solid #ffeeba; padding: 20px; border-radius: 5px; margin-bottom: 15px; font-style: italic; white-space: pre-wrap; }
+        
+        /* Màu sắc kết quả */
+        .correct-bg { background-color: #d4edda !important; border-color: #c3e6cb !important; }
+        .wrong-bg { background-color: #f8d7da !important; border-color: #f5c6cb !important; }
+        .correct-text { color: #155724; font-weight: bold; }
+        .wrong-text { color: #721c24; font-weight: bold; }
+        .ans-hint { display: none; margin-top: 10px; font-weight: bold; color: #155724; border-top: 1px dashed #c3e6cb; padding-top: 5px; }
+
+        ul { list-style: none; padding-left: 5px; }
+        li { margin-bottom: 10px; }
+        select { padding: 4px; border-radius: 4px; border: 1px solid #ced4da; }
+        
+        .fill-text { line-height: 2.8; font-size: 1.1em; background: #fafafa; padding: 20px; border: 1px solid #eee; }
+        .btn-check { display: block; width: 100%; padding: 15px; background: #bf0000; color: white; border: none; border-radius: 5px; font-size: 18px; font-weight: bold; cursor: pointer; margin-top: 30px; }
+        .btn-check:hover { background: #8e0000; }
+        #score-board { display: none; text-align: center; font-size: 24px; font-weight: bold; padding: 20px; border-radius: 8px; margin-bottom: 20px; position: sticky; top: 0; z-index: 1000; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>BÀI TẬP TRẮC NGHIỆM LỊCH SỬ 10 - BÀI 11</h1>
+    <div id="score-board"></div>
+
+    <h2>I. PHẦN TRẮC NGHIỆM (20 câu chọn 4 đáp án A, B, C, D)</h2>
+    <div id="mcq-section"></div>
+
+    <h2>II. PHẦN TRẮC NGHIỆM ĐÚNG/SAI</h2>
+    
+    <div class="question-box" id="tf-1">
+        <p><strong>Câu 1. Đọc đoạn tư liệu sau đây:</strong></p>
+        <div class="reading-box">“Nền văn minh của người Việt cổ với biểu tượng trống đồng Đông Sơn thực chất là một nền văn minh nông nghiệp trồng lúa nước dựa trên nền tảng cộng đồng xóm làng và một cơ cấu chính trị nhà nước phôi thai, không những đã vươn tới một trình độ phát triển khá cao, mà còn xác lập lối sống Việt Nam, truyền thống Việt Nam, đặt cơ sở vững chắc cho toàn bộ sự tồn tại và phát triển của quốc gia - dân tộc sau đó.”</div>
+        <p>Hãy chọn Đúng hoặc Sai cho mỗi ý sau:</p>
+        <ul>
+            <li>a. Nền văn minh của người Việt cổ với biểu tượng trống đồng “Đông Sơn” được nhắc đến trong đoạn tư liệu chính là nền văn minh Văn Lang - Âu Lạc. 
+                <select id="tf1a"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf1a"></span>
+            </li>
+            <li>b. Bản chất của “nền văn minh của người Việt cổ với biểu tượng trống đồng Đông Sơn” là một nền văn minh lấy kinh tế nông nghiệp trồng lúa nước là chủ đạo với bộ máy chính quyền đơn giản, sơ khai.
+                <select id="tf1b"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf1b"></span>
+            </li>
+            <li>c. Toàn bộ sự tồn tại và phát triển của quốc gia - dân tộc Việt Nam sau này phụ thuộc hoàn toàn vào nền văn minh đầu tiên của người Việt cổ.
+                <select id="tf1c"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf1c"></span>
+            </li>
+            <li>d. Đoạn tư liệu cung cấp thông tin về quá trình xác lập các truyền thống tốt đẹp của dân tộc Việt Nam.
+                <select id="tf1d"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf1d"></span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="question-box" id="tf-2">
+        <p><strong>Câu 2. Đọc đoạn tư liệu sau đây:</strong></p>
+        <div class="reading-box" style="text-align: center;">“Dù ai đi ngược về xuôi<br>Nhớ ngày giỗ Tổ mùng mười tháng Ba”</div>
+        <div class="reading-box">Lễ hội đền Hùng tại Phú Thọ được tổ chức vào ngày 10 tháng Ba âm lịch hằng năm. Đây là dịp để người dân Việt Nam tưởng nhớ công lao dựng nước của các Vua Hùng, thể hiện đạo lý truyền thống “uống nước nhớ nguồn” và tinh thần đại đoàn kết dân tộc. Năm 2012, UNESCO đã ghi danh Tín ngưỡng thờ cúng Hùng Vương là Di sản Văn hóa phi vật thể đại diện của nhân loại.</div>
+        <p>Hãy chọn Đúng hoặc Sai cho mỗi ý sau:</p>
+        <ul>
+            <li>a. Đoạn tư liệu trên đã tóm tắt lại một tác phẩm văn học dân gian của nước ta.
+                <select id="tf2a"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf2a"></span>
+            </li>
+            <li>b. Ngày giỗ tổ mùng 10 tháng Ba âm lịch hàng năm nhằm tưởng nhớ công lao của các Vua Hùng được coi là quốc giỗ của dân tộc ta.
+                <select id="tf2b"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf2b"></span>
+            </li>
+            <li>c. Ngày giỗ tổ mùng 10 tháng Ba âm lịch lần đầu tiên được tổ chức vào năm 2012 khi tín ngưỡng này được UNESCO ghi danh.
+                <select id="tf2c"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf2c"></span>
+            </li>
+            <li>d. Tín ngưỡng thờ cúng Tổ Hùng Vương là tín ngưỡng duy nhất của Việt Nam hiện nay đã phát huy cao độ truyền thống “uống nước nhớ nguồn” của dân tộc.
+                <select id="tf2d"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select>
+                <span id="fb-tf2d"></span>
+            </li>
+        </ul>
+    </div>
+
+    <h2>III. PHẦN TỰ LUẬN (CHỌN TỪ ĐIỀN VÀO CHỖ TRỐNG)</h2>
+    <div class="question-box" id="fill-section">
+        <div style="text-align: center; font-weight: bold; margin-bottom: 15px; background: #eee; padding: 10px;">
+            A. Đấu vật | B. Tổ tiên | C. Nhuộm răng | D. Nông nghiệp | E. Mặt Trời | G. Tự nhiên
+        </div>
+        <div class="fill-text">
+            Tín ngưỡng sùng bái các lực lượng (1) 
+            <select id="f1"><option value="">--Chọn--</option><option value="A">A. Đấu vật</option><option value="B">B. Tổ tiên</option><option value="C">C. Nhuộm răng</option><option value="D">D. Nông nghiệp</option><option value="E">E. Mặt Trời</option><option value="G">G. Tự nhiên</option></select>
+            thể hiện qua các nghi thức như: thờ thần (2) 
+            <select id="f2"><option value="">--Chọn--</option><option value="A">A. Đấu vật</option><option value="B">B. Tổ tiên</option><option value="C">C. Nhuộm răng</option><option value="D">D. Nông nghiệp</option><option value="E">E. Mặt Trời</option><option value="G">G. Tự nhiên</option></select>
+            , thần núi, thần sông; thờ cúng (3) 
+            <select id="f3"><option value="">--Chọn--</option><option value="A">A. Đấu vật</option><option value="B">B. Tổ tiên</option><option value="C">C. Nhuộm răng</option><option value="D">D. Nông nghiệp</option><option value="E">E. Mặt Trời</option><option value="G">G. Tự nhiên</option></select>
+            , anh hùng, thủ lĩnh; thực hành lễ nghi (4) 
+            <select id="f4"><option value="">--Chọn--</option><option value="A">A. Đấu vật</option><option value="B">B. Tổ tiên</option><option value="C">C. Nhuộm răng</option><option value="D">D. Nông nghiệp</option><option value="E">E. Mặt Trời</option><option value="G">G. Tự nhiên</option></select>
+            cầu mong mùa màng bội thu. Trong các dịp lễ hội, cư dân thường tổ chức đua thuyền, (5) 
+            <select id="f5"><option value="">--Chọn--</option><option value="A">A. Đấu vật</option><option value="B">B. Tổ tiên</option><option value="C">C. Nhuộm răng</option><option value="D">D. Nông nghiệp</option><option value="E">E. Mặt Trời</option><option value="G">G. Tự nhiên</option></select>
+            . Phong tục tập quán có những nét đặc sắc như tục ăn trầu, (6) 
+            <select id="f6"><option value="">--Chọn--</option><option value="A">A. Đấu vật</option><option value="B">B. Tổ tiên</option><option value="C">C. Nhuộm răng</option><option value="D">D. Nông nghiệp</option><option value="E">E. Mặt Trời</option><option value="G">G. Tự nhiên</option></select>
+            , xăm mình.
+        </div>
+    </div>
+
+    <button class="btn-check" onclick="grade()">NỘP BÀI & KIỂM TRA ĐÁP ÁN</button>
+</div>
+
+<script>
+    const quizData = [
+        { q: "Cơ sở hình thành nhà nước Văn Lang - Âu Lạc là văn hóa:", options: ["Đông Sơn.", "Đồng Nai.", "Sa Huỳnh.", "Óc Eo."], ans: "A" },
+        { q: "Nền văn minh Văn Lang - Âu Lạc được hình thành ở khu vực nào sau đây của Việt Nam ngày nay?", options: ["Lưu vực sông Hồng, sông Mã, sông Cả.", "Các tỉnh miền núi và trung du phía Bắc.", "Lưu vực sông Hồng và sông Thu Bồn.", "Các tỉnh đồng bằng Nam Trung Bộ."], ans: "A" },
+        { q: "Cơ sở kinh tế tác động đến sự hình thành nền văn minh Văn Lang - Âu Lạc là", options: ["kinh tế thủ công nghiệp và thương nghiệp đóng vai trò chủ đạo.", "hoạt động thương mại đường biển phát triển từ sớm.", "các tuyến đường biển thúc đẩy kinh tế thương mại phát triển.", "nghề nông trồng lúa nước phát triển trên cơ sở công cụ bằng đồng."], ans: "D" },
+        { q: "Tên nước đầu tiên của dân tộc Việt Nam là", options: ["Văn Lang.", "Âu Lạc.", "Đại Việt.", "Việt Nam."], ans: "A" },
+        { q: "Kinh đô của nước Âu Lạc là", options: ["Cổ Loa (Đông Anh, Hà Nội).", "Phong Châu (Việt Trì, Phú Thọ).", "Trà Kiệu (Quảng Nam).", "Chà Bàn (Bình Định)."], ans: "A" },
+        { q: "Nền văn minh Văn Lang - Âu Lạc còn được gọi là", options: ["văn minh sông Hồng.", "văn minh Phù Nam.", "văn minh Sa Huỳnh.", "văn minh Trống đồng."], ans: "A" },
+        { q: "Địa bàn cư trú chủ yếu của cư dân Việt cổ thuộc khu vực nào trên lãnh thổ Việt Nam ngày nay?", options: ["Khu vực Bắc Bộ và Bắc Trung Bộ.", "Khu vực Trung Bộ ngày nay.", "Khu vực Nam Bộ ngày nay.", "Cư trú rải rác trên toàn lãnh thổ Việt Nam."], ans: "A" },
+        { q: "Nhận xét nào dưới đây là không đúng về ý nghĩa của nền văn minh Văn Lang - Âu Lạc?", options: ["Là nền văn minh đầu tiên của dân tộc Việt Nam.", "Phác họa và định hình bản sắc dân tộc, giúp dân tộc có sức mạnh trường tồn, không bị đồng hóa trước sự xâm lược của các thế lực ngoại bang.", "Đưa Việt Nam trở thành quốc gia giàu mạnh nhất khu vực Đông Nam Á vào thời kì cổ đại.", "Đặt nền móng vững chắc cho sự phát triển của các nền văn minh tiếp theo trong lịch sử dân tộc."], ans: "C" },
+        { q: "Truyền thống biết ơn tổ tiên, các vị anh hùng có công với làng nước của người Việt Nam hiện nay bắt nguồn từ thời", options: ["Văn Lang - Âu Lạc.", "Lâm Ấp.", "Chăm-pa.", "Phù Nam."], ans: "A" },
+        { q: "Đặc trưng về cư trú và di chuyển của cư dân trong nền văn minh Văn Lang - Âu Lạc là", options: ["ở nhà sàn, di chuyển bằng thuyền, bò, ngựa.", "ở nhà trệt, di chuyển trên sông, suối bằng thuyền, bè.", "ở nhà sàn, di chuyển trên sông nước chủ yếu bằng thuyền, bè.", "ở nhà trệt, đi chuyển bằng xe, ngựa."], ans: "A" },
+        { q: "Hiện vật nào sau đây tiêu biểu cho trình độ chế tác của cư dân Văn Lang - Âu Lạc?", options: ["Trống đồng Đông Sơn.", "Tiền đồng Óc Eo.", "Phù điêu Khương Mỹ.", "Tượng phật Đồng Dương."], ans: "A" },
+        { q: "Nội dung nào sau đây không thể hiện nét tiêu biểu về đời sống tinh thần của cư dân Văn Lang - Âu Lạc?", options: ["Có nghi thức thờ thần Hủy diệt và thần Sáng tạo.", "Hoạt động âm nhạc, ca múa có vị trí quan trọng trong đời sống.", "Có tục thờ cúng tổ tiên và những người có công với cộng đồng.", "Có tục ăn trầu, nhuộm răng, xăm mình."], ans: "A" },
+        { q: "Việc sử dụng phổ biến công cụ bằng đồng thau kết hợp công cụ bằng sắt đã mang lại hiệu quả nào sau đây?", options: ["Vùng đồng bằng các sông lớn được khai phá.", "Thúc đẩy sự phát triển của nghề gốm mỹ nghệ.", "Thúc đẩy sự phát triển nông nghiệp trồng lúa nước.", "Phổ biến việc dùng cày với sức kéo của trâu, bò."], ans: "C" },
+        { q: "Tổ chức nhà nước thời Văn Lang - Âu Lạc là", options: ["Vua - lạc hầu, lạc tướng - lạc dân.", "Vua - vương công, quý tộc - bộ chính.", "Vua - lạc hầu, lạc tướng - bồ chính.", "Hùng Vương - lạc hầu, lạc tướng - tù trưởng."], ans: "C" },
+        { q: "Nhận xét nào sau đây thể hiện đúng đặc điểm của bộ máy nhà nước Văn Lang - Âu Lạc?", options: ["Xây dựng bộ máy chuyên chế ở trình độ cao.", "Bộ máy nhà nước đảm bảo tính dân chủ.", "Bộ máy nhà nước sơ khai nhưng thể hiện được chủ quyền dân tộc.", "Tổ chức đơn giản, sơ khai nhưng thể hiện được chủ quyền."], ans: "D" },
+        { q: "Trong đời sống thường ngày, nam giới người Việt cổ mặc trang phục như thế nào?", options: ["Mặc áo ngắn, đóng khố, đi guốc mộc.", "Mặc áo thụ động, đội khăn xếp, đi guốc mộc.", "Đóng khố, để mình trần, đi chân đất.", "Đóng khố, đi dép làm từ mo cau."], ans: "C" },
+        { q: "Loại hình nhà ở phổ biến của người Việt cổ là", options: ["nhà tranh vách đất.", "nhà mái bằng xây từ gạch.", "nhà trệt xây từ gạch.", "nhà sàn làm từ gỗ, tre, nứa."], ans: "D" },
+        { q: "Nội dung nào sau đây không phải là cơ sở tự nhiên dẫn tới sự hình thành của văn minh Văn Lang - Âu Lạc?", options: ["Khí hậu nhiệt đới ẩm gió mùa.", "Giàu có về tài nguyên khoáng sản.", "Hệ thống sông ngòi dày đặc.", "Đất đai khô cằn, khó canh tác."], ans: "D" },
+        { q: "Nội dung nào dưới đây không phản ánh đúng đời sống vật chất của người Việt cổ trong xã hội Văn Lang - Âu Lạc?", options: ["Hoạt động kinh tế chính là nông nghiệp lúa nước.", "Tín ngưỡng phồn thực, thờ cúng ông bà tổ tiên.", "Tục xăm mình, ăn trầu, nhuộm răng đen.", "Âm nhạc phát triển cả về nhạc cụ lẫn loại hình biểu diễn."], ans: "A" },
+        { q: "Nội dung nào sau đây không phải là cơ sở hình thành của nhà nước Văn Lang - Âu Lạc?", options: ["Điều kiện tự nhiên thuận lợi cho phát triển kinh tế nông nghiệp.", "Chịu ảnh hưởng mạnh mẽ từ các nền văn minh bên ngoài: Ấn Độ, Trung Hoa.", "Sự tan rã của công xã nguyên thủy dẫn đến sự phân hóa xã hội.", "Xuất phát từ nhu cầu đoàn kết phát triển kinh tế, chống ngoại xâm."], ans: "B" }
+    ];
+
+    const mcqContainer = document.getElementById('mcq-section');
+    quizData.forEach((item, index) => {
+        const div = document.createElement('div');
+        div.className = 'question-box';
+        div.id = `qbox-${index}`;
+        div.innerHTML = `
+            <p><strong>Câu ${index + 1}:</strong> ${item.q}</p>
+            <ul>
+                ${item.options.map((opt, i) => `
+                    <li><label><input type="radio" name="q${index}" value="${String.fromCharCode(65 + i)}"> ${String.fromCharCode(65 + i)}. ${opt}</label></li>
+                `).join('')}
+            </ul>
+            <div class="ans-hint" id="hint-${index}">Đáp án đúng: ${item.ans}</div>
+        `;
+        mcqContainer.appendChild(div);
+    });
+
+    function grade() {
+        let score = 0;
+        const total = 34; // 20 MC + 8 TF + 6 Fill
+
+        // MC Grade
+        quizData.forEach((item, index) => {
+            const selected = document.querySelector(`input[name="q${index}"]:checked`);
+            const box = document.getElementById(`qbox-${index}`);
+            const hint = document.getElementById(`hint-${index}`);
+            hint.style.display = 'block';
+            if (selected && selected.value === item.ans) {
+                score++;
+                box.className = 'question-box correct-bg';
+            } else {
+                box.className = 'question-box wrong-bg';
+            }
+        });
+
+        // TF Grade
+        const tfAns = {tf1a: "Sai", tf1b: "Đúng", tf1c: "Đúng", tf1d: "Sai", tf2a: "Sai", tf2b: "Đúng", tf2c: "Sai", tf2d: "Sai"};
+        for (let key in tfAns) {
+            const el = document.getElementById(key);
+            const fb = document.getElementById(`fb-${key}`);
+            if (el.value === tfAns[key]) {
+                score++;
+                fb.innerHTML = " (Đúng ✅)"; fb.className = "correct-text";
+            } else {
+                fb.innerHTML = ` (Sai ❌ - Đáp án: ${tfAns[key]})`; fb.className = "wrong-text";
+            }
+        }
+
+        // Fill Grade
+        const fAns = {f1: "G", f2: "E", f3: "B", f4: "D", f5: "A", f6: "C"};
+        for (let key in fAns) {
+            const el = document.getElementById(key);
+            if (el.value === fAns[key]) {
+                score++;
+                el.style.backgroundColor = "#d4edda";
+            } else {
+                el.style.backgroundColor = "#f8d7da";
+            }
+        }
+
+        const board = document.getElementById('score-board');
+        const finalGrade = (score / total * 10).toFixed(2);
+        board.style.display = 'block';
+        board.innerHTML = `KẾT QUẢ: ${score}/${total} CÂU ĐÚNG - ĐIỂM SỐ: ${finalGrade}`;
+        board.style.backgroundColor = finalGrade >= 5 ? "#d4edda" : "#f8d7da";
+        board.style.color = finalGrade >= 5 ? "#155724" : "#721c24";
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+</script>
+
+</body>
+</html>
